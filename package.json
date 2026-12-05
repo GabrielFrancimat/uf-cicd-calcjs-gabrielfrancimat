@@ -2,12 +2,18 @@
   "name": "uf-cicd-calcjs-gabrielfrancimat",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "src/calculadora.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "jest"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  },
+  "files": [
+    "src/calculadora.js"
+  ]
 }
